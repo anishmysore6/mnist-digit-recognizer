@@ -1,4 +1,4 @@
-# MNIST Digit Recognizer
+# MNIST Digit Recognizer 6️⃣
 
 **ENGR-126 Midterm 1: Teaching a Neural Network to Read Handwriting.**
 
